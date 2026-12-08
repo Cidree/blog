@@ -388,7 +388,7 @@ course_page_hero <- function(course) {
         span(bi("play-circle"),
              sprintf(tr(course, "%d h of video", "%d h de vídeo"), course$video_hours)),
         span(bi("person"), tr(course, "Created by ", "Creado por "),
-             a(href = file.path(site_root, "about.qmd"), "Adrián Cidre"))
+             a(href = file.path(site_root, "index.html"), "Adrián Cidre"))
       )
     )
   )
