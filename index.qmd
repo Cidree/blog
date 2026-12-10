@@ -117,4 +117,4 @@ Thank you for visiting, and I hope we can learn together! Just a quick note — 
 
 [Download my CV](assets/docs/CV_AdrianCidre.pdf){.btn .btn-outline-primary target="_blank"}
 
-My CV was created using the `{vitae}` R package, and you can find the source code in [this repository](https://github.com/Cidree/Curriculum_ACG).
+My CV was created using the `{vitae}` R package.
