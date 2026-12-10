@@ -97,9 +97,13 @@ When I finished the Master, I asked for an Erasmus+ internship at the Norwegian 
 :::
 
 ::: {.g-col-12 .g-col-md-6}
-Finally, in 2025 I started working in a project of adaptive silviculture of the Canary pine in Tenerife🏝️. I lived in Tenerife for some months, and I developed some models to describe forest types in the island. I also worked creating a system of permanent plots continuing a work that started in 1989 to assess the dynamics, and performance of different thinning schemes, both for production and wildfire resistance. For different circumstances I had to leave the job in August 2025, and that's a quick description of my life since my first steps in the forest sector.
+In 2025 I started working in a project of adaptive silviculture of the Canary pine in Tenerife🏝️. I lived in Tenerife for some months, and I developed some models to describe forest types in the island. I also worked creating a system of permanent plots continuing a work that started in 1989 to assess the dynamics, and performance of different thinning schemes, both for production and wildfire resistance. For different circumstances I had to leave the job in August 2025, but the island still has a special place in my heart.
 :::
 :::::
+
+Right after that island adventure, I started a new chapter at [Technosylva](https://technosylva.com/){target="_blank"} as a Data Validation Specialist. Technosylva develops wildfire risk and fire behavior technology used by fire agencies and utilities around the world, so it felt like closing a circle: the wildfires I fought as a firefighter are now the focus of my work from the data side 🔥📊. My role is to make sure the data behind these models is reliable. It lets me combine my forestry and wildfire background with the GIS and R skills I have built over the years.
+
+And that's a quick description of my life since my first steps in the forest sector.
 
 ## GIS specialist and R
 
